@@ -1,0 +1,28 @@
+<%- include('partials/header') %>
+
+<section class="grid">
+  <% if (products.length === 0) { %>
+    <p class="empty">Belum ada produk. Tambahkan dulu!</p>
+  <% } %>
+
+  <% products.forEach(p => { %>
+    <div class="card">
+      <div class="img-wrap">
+        <img src="<%= p.image %>" alt="<%= p.name %>">
+      </div>
+      <h3><%= p.name %></h3>
+      <p>📂 Kategori: <%= p.Category ? p.Category.name : '-' %></p>
+      <p>💰 Rp<%= p.price.toLocaleString() %></p>
+      <p>⭐ Rating: <%= p.rating %></p>
+      <p>🔥 Popularitas: <%= p.popularity %></p>
+
+      <form action="/delete/<%= p.id %>" method="POST" onsubmit="return confirm('Yakin mau hapus produk ini?')">
+    <button type="submit" class="btn-delete">🗑️ Hapus</button>
+  </form>
+   <a href="/edit/<%= p.id %>" class="btn-edit">✏️ Edit</a>
+    </div>
+    </div>
+  <% }) %>
+</section>
+
+<%- include('partials/footer') %>

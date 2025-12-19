@@ -1,0 +1,23 @@
+<%- include('partials/header') %>
+
+<section class="form-section">
+  <h2>Tambah Produk</h2>
+  <form action="/add" method="POST" class="form">
+    <input name="name" placeholder="Nama Produk" required>
+    <input name="price" placeholder="Harga (Rp)" type="number" required>
+    <input name="rating" placeholder="Rating (1–5)" step="0.1" type="number" required>
+    <input name="popularity" placeholder="Popularitas (1–100)" type="number" required>
+    <input name="image" placeholder="URL Gambar">
+
+    <select name="categoryId" required>
+      <option value="">-- Pilih Kategori --</option>
+      <% categories.forEach(c => { %>
+        <option value="<%= c.id %>"><%= c.name %></option>
+      <% }) %>
+    </select>
+
+    <button type="submit">Tambah Produk</button>
+  </form>
+</section>
+
+<%- include('partials/footer') %>

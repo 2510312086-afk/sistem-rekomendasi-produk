@@ -1,0 +1,25 @@
+<%- include('partials/header') %>
+
+<section class="form-section">
+  <h2>Edit Produk</h2>
+  <form action="/edit/<%= product.id %>" method="POST" class="form">
+    <input type="text" name="name" value="<%= product.name %>" required>
+    <input type="number" name="price" value="<%= product.price %>" required>
+    <input type="number" name="rating" step="0.1" value="<%= product.rating %>" required>
+    <input type="number" name="popularity" value="<%= product.popularity %>" required>
+    <input type="text" name="image" value="<%= product.image %>">
+
+    <!-- Dropdown kategori -->
+    <select name="categoryId" required>
+      <% categories.forEach(c => { %>
+        <option value="<%= c.id %>" <%= c.id === product.CategoryId ? 'selected' : '' %>>
+          <%= c.name %>
+        </option>
+      <% }) %>
+    </select>
+
+    <button type="submit">Update Produk</button>
+  </form>
+</section>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,19 @@
+<%- include('partials/header') %>
+
+<section class="grid">
+  <h2>Ranking Produk Berdasarkan Skor</h2>
+  <% products.forEach((p, i) => { %>
+    <div class="card rank">
+      <h4>#<%= i + 1 %></h4>
+      <img src="<%= p.image %>" alt="<%= p.name %>">
+      <h3><%= p.name %></h3>
+      <p>📂 Kategori: <%= p.Category ? p.Category.name : '-' %></p>
+      <p>⭐ Rating: <%= p.rating %></p>
+      <p>🔥 Popularitas: <%= p.popularity %></p>
+      <p>💰 Rp<%= p.price.toLocaleString() %></p>
+      <p>🏆 Skor: <b><%= p.score %></b></p>
+    </div>
+  <% }) %>
+</section>
+
+<%- include('partials/footer') %>

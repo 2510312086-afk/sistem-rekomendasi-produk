@@ -1,0 +1,241 @@
+/* === FONT & GLOBAL STYLE === */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #1a120c, #0f0b07 80%);
+  color: #f6e3c5;
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background: linear-gradient(90deg, #3a2a1a, #2c1d11);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #c49a6c;
+}
+
+.navbar h2 {
+  color: #f0d7a5;
+  text-shadow: 0 0 10px rgba(255, 214, 153, 0.8);
+  letter-spacing: 1.5px;
+  font-size: 1.3rem;
+}
+
+.nav-links a {
+  color: #f6e3c5;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 12px;
+  transition: 0.3s;
+  background: transparent;
+}
+
+.nav-links a:hover {
+  background: #c49a6c;
+  color: #1a120c;
+  box-shadow: 0 0 15px rgba(196, 154, 108, 0.8);
+  transform: scale(1.08);
+}
+
+/* === SECTION GRID === */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2rem;
+  gap: 2rem;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === CARD STYLE === */
+.card {
+  background: linear-gradient(160deg, rgba(58,42,26,0.9), rgba(28,18,10,0.9));
+  border: 2px solid #c49a6c;
+  border-radius: 20px;
+  width: 240px;
+  padding: 1rem;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+  transition: all 0.35s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 35px rgba(255, 208, 141, 0.7);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 15px;
+  border: 2px solid #c49a6c;
+  box-shadow: 0 0 15px rgba(196,154,108,0.3);
+}
+
+.card h3 {
+  color: #f8dfb8;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.card p {
+  margin: 3px 0;
+  font-size: 0.9rem;
+  color: #e7cda6;
+}
+
+/* === FORM STYLE === */
+.form-section {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.form-section h2 {
+  color: #f8dfb8;
+  text-shadow: 0 0 8px #c49a6c;
+  margin-bottom: 1.5rem;
+}
+
+.form input {
+  display: block;
+  margin: 10px auto;
+  width: 50%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #c49a6c;
+  background-color: #2b1f15;
+  color: #f8dfb8;
+  transition: 0.3s;
+}
+
+.form input:focus {
+  outline: none;
+  box-shadow: 0 0 15px #c49a6c;
+}
+
+/* DROPDOWN */
+.form select {
+  display: block;
+  margin: 10px auto;
+  width: 51.5%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #c49a6c;
+  background-color: #2b1f15;
+  color: #f8dfb8;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.form select:focus {
+  outline: none;
+  box-shadow: 0 0 15px #c49a6c;
+}
+
+
+/* STYLE DROPDOWN */
+option {
+  background-color: #2b1f15;
+  color: #f8dfb8;
+  font-size: 14px;
+}
+
+
+/* TOMBOL */
+button {
+  background: linear-gradient(to right, #c49a6c, #9e7645);
+  color: #1a120c;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(255, 214, 153, 0.9);
+}
+
+/* === ABOUT === */
+.about {
+  text-align: center;
+  margin: 3rem;
+}
+
+.about h2 {
+  color: #f8dfb8;
+  text-shadow: 0 0 10px #c49a6c;
+}
+
+.about p {
+  color: #f6e3c5;
+  font-size: 1.05rem;
+  margin-top: 1rem;
+}
+
+/* === SCROLLBAR === */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c49a6c;
+  border-radius: 10px;
+}
+
+/* === CARD ACTION BUTTONS === */
+.btn-delete {
+  background: linear-gradient(90deg, #a83232, #7a1414);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 12px;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-delete:hover {
+  background: linear-gradient(90deg, #ff5555, #c73838);
+  box-shadow: 0 0 15px rgba(255, 85, 85, 0.7);
+  transform: scale(1.05);
+}
+
+.btn-edit {
+  display: inline-block;
+  background: linear-gradient(90deg, #3c8e3c, #2e6a2e);
+  color: #fff;
+  border-radius: 10px;
+  padding: 6px 12px;
+  margin-top: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-edit:hover {
+  background: linear-gradient(90deg, #5ad25a, #3da73d);
+  box-shadow: 0 0 15px rgba(90, 210, 90, 0.8);
+  transform: scale(1.05);
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
